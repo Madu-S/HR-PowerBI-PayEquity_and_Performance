@@ -7,13 +7,13 @@ An interactive three-page Power BI dashboard analyzing compensation fairness, pe
 ## Dashboard Previews
 
 ### 1. Compensation & Pay Equity Analysis
-![Compensation and Pay Equity Analysis](Compensation and Pay Equity.png)
+![Compensation and Pay Equity Analysis](<Compensation and Pay Equity.png>)
 
 ### 2. Performance, Retention & Sourcing Analysis
-![Performance, Retention and Sourcing Analysis](Performance, Retention and Sourcing.png)
+![Performance, Retention and Sourcing Analysis](<Performance, Retention and Sourcing.png>)
 
 ### 3. Workforce Attendance, Tenure & Engagement
-![Workforce Attendance, Tenure and Engagement](Attendance, Tenure and Engagement.png)
+![Workforce Attendance, Tenure and Engagement](<Attendance, Tenure and Engagement.png>)
 
 ---
 
